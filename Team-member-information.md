@@ -1,6 +1,24 @@
-Sl. No.	Name	Roll Number	SRN Number
-1	Sudheer	1517	01fe26bec021
-2	Priya	1525	01fe26bec031
-3	Mallikarjun	1529	01fe26bec035
-4	Prajwal	1546	01fe26bec142
-5	Amulya	1568	01fe26bec08
+1. Sudheer
+
+* Roll Number: 1517
+* SRN Number: 01fe26bec021
+
+2. Priya
+
+* Roll Number: 1525
+* SRN Number: 01fe26bec031
+
+3. Mallikarjun
+
+* Roll Number: 1529
+* SRN Number: 01fe26bec035
+
+4. Prajwal
+
+* Roll Number: 1546
+* SRN Number: 01fe26bec142
+
+5. Amulya
+
+* Roll Number: 1568
+* SRN Number: 01fe26bec081
