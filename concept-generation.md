@@ -32,5 +32,8 @@ Convert rotary motion into reciprocating motion using a crank and connecting rod
 4. Wing movement function-Transfer motion through the linkage mechanism.
 Move the wings up and down.Imitate the flapping motion of a kingfisher.
 5. Structural function-Support the bird's body.Hold the motor and mechanical components.Provide a pivot for wing movement.Use layered paper or cardboard feathers.
+
+
 4.3 morphological chart
+
 
