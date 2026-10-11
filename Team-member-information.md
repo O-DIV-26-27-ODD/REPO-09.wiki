@@ -122,7 +122,7 @@ td
 SL.NO | NAME OF TEAM   MEMBER | ROLL NO. | USN NO.
 -- | -- | -- | --
 1 | Sudheer | 1515 | 01FE26BEC021
-1 | Priya | 1525 | 01FE26BEC031
+2 | Priya | 1525 | 01FE26BEC031
 3 | Mallikarjun | 1529 | 01FE26BEC035
 4 | Prajwal | 1546 | 01FE26BEC042
 5 | Amulya | 1568 | 01FE26BEC081
