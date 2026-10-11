@@ -40,6 +40,14 @@ Move the wings up and down.Imitate the flapping motion of a kingfisher.
 
 4.4 generated concepts
 design 1
+<img width="1600" height="1188" alt="1" src="https://github.com/user-attachments/assets/d8191d46-a624-4986-a616-4215cbf14db0" />
+design 2
+<img width="1600" height="1200" alt="2" src="https://github.com/user-attachments/assets/fcb44090-9379-4609-833c-e12ffb0a76d5" />
+design3
+<img width="1600" height="1147" alt="3" src="https://github.com/user-attachments/assets/e2dc964f-ceab-4532-8c13-c450adce87cf" />
+design4
+<img width="1600" height="1016" alt="4" src="https://github.com/user-attachments/assets/b495c7b2-f345-4d0d-8a19-dd37d5d5dda2" />
+
 
 
 
