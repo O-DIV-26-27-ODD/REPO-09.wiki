@@ -35,5 +35,12 @@ Move the wings up and down.Imitate the flapping motion of a kingfisher.
 
 
 4.3 morphological chart
+<img width="1600" height="646" alt="morpho" src="https://github.com/user-attachments/assets/90535453-0fe3-44cb-ba66-d023b9943491" />
+
+
+4.4 generated concepts
+design 1
+
+
 
 
