@@ -1,6 +1,7 @@
-NEED STATEMENTS
+NEED STATEMENT
 
 To design and develop a low-cost, sensor-controlled mechanical bird that automatically flaps its wings when a person approach.
+
 
 3.1 QUESTIONS AND ANSWERS 
 
@@ -91,6 +92,7 @@ Constraints: 3, 5, 6, 7, 8, 11, 13, 16, 19, 20
  8.Connecting wires and a supporting base.
 
 
+
 3.3 IDENTIFYING CLIENT'S OBJECTIVES
 
  1.The bird should detect a person automatically.
@@ -108,9 +110,11 @@ Constraints: 3, 5, 6, 7, 8, 11, 13, 16, 19, 20
  7.The project should be easy to operate and maintain.
 
 
+
 PROBLEM DEFINITION VERSION 1.1
 
 To develop a mechanical bird that detects a nearby person and automatically flaps its wings using an ultrasonic sensor, Arduino, and motor mechanism.
+
 
 
 3.4 IDENTIFY CONSTRAINTS
@@ -130,9 +134,11 @@ To develop a mechanical bird that detects a nearby person and automatically flap
  7.Detection: The sensor should reliably detect a nearby person within the selected range.
 
 
+
 PROBLEM DEFINITION VERSION 1.2
 
 To design a safe, lightweight, and affordable sensor-controlled mechanical bird that detects human   presence and converts the motor's rotary motion into repeated wing-flapping movement.
+
 
 
 3.5 ESTABLISH FUNCTIONS
@@ -158,6 +164,7 @@ To design a safe, lightweight, and affordable sensor-controlled mechanical bird 
   7.Transfer motion to both wings.
 
   8.Stop wing movement when the person moves away.
+
 
 
 PROBLEM DEFINITION VERSION 1.3
