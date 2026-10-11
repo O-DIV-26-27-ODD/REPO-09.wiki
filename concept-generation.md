@@ -1,50 +1,25 @@
 establishing functions 4.1
 
 
-main function
+**main function**
 To design and develop a kinetic bird sculpture with automatically moving wings
 
 
-sub function 
+**sub function **
+***
+
 Sl. No.
-Function                                                                            Description
-1 Detect an object                                                                     Detect the presence of an object using an ultrasonic sensor.
-2 Supply electrical power                                                          Provide power to the sensor, control circuit, and motor using a battery.
-3 Control the system                                                      Process the sensor signal and control the motor using a suitable control circuit.
-4 Generate rotary motion                                                                        Use a DC geared motor to produce rotational motion.
-5 Convert motion                                                         Use a crank and connecting rod to convert rotary motion into reciprocating motion.
-6 Transfer motion                                                                          Transfer the motion to the wings through a linkage mechanism.
-7 Flap the wings                                                                          Move the wings up and down to imitate a kingfisher's flight.
-8 Support the structure                                                       Use a bird body, shoulder pivot, and supporting frame to hold the components.
-9 Create the appearance                                               Use layered paper or cardboard feathers to give the sculpture a realistic appearance.
+***
+
+<img width="1280" height="720" alt="TABLE" src="https://github.com/user-attachments/assets/30532038-cc7a-4d89-b446-9e21f847e805" />
+
 
 Overall Working Principle
 The ultrasonic sensor detects an object and sends a signal to the control circuit. The control circuit activates the DC geared motor. The motor rotates the crank, which moves the connecting rod. This mechanism transfers motion to the wings, making them flap up and down.
 
 4.2 function tree 
-
-
-KINETIC KINGFISHER
-           BIRD SCULPTURE
-                  |
-      ┌───────────┼────────────┐
-      |           |            |
-  Sensing      Actuation    Structure
-      |           |            |
- Ultrasonic   DC Geared    Bird Body
-  Sensor        Motor      & Frame
-      |           |
- Object       Rotary Motion
- Detection        |
-             Crank & Connecting Rod
-                    |
-              Motion Transfer
-                    |
-               Wing Linkage
-                    |
-              Moving Wings
-                    |
-             Up-and-Down Wing Flapping
+<img width="1280" height="853" alt="kinectic" src="https://github.com/user-attachments/assets/c9472fc7-14a5-4ea2-9e60-36512a2a3e8b" />
+ 
 
 Function Tree — Detailed Branches
 1. Sensing function  -Detect the presence of an object.
