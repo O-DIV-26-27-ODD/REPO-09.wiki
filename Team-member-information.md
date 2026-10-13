@@ -119,13 +119,13 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-SL.NO | NAME OF TEAM   MEMBER | ROLL NO. | USN NO.
--- | -- | -- | --
-1 | Sudheer | 1515 | 01FE26BEC021
-2 | Priya | 1525 | 01FE26BEC031
-3 | Mallikarjun | 1529 | 01FE26BEC035
-4 | Prajwal | 1546 | 01FE26BEC042
-5 | Amulya | 1568 | 01FE26BEC081
+SL.NO | NAME OF TEAM   MEMBER | ROLL NO. | USN NO. |E MAIL ID|
+-- | -- | -- | -- |-- |
+1 | Sudheer | 1515 | 01FE26BEC021|01fe26bec021@kletech.ac.in|
+2 | Priya | 1525 | 01FE26BEC031|01fe26bec031@kletech.ac.in|
+3 | Mallikarjun | 1529 | 01FE26BEC035|01fe26bec035@kletech.ac.in|
+4 | Prajwal | 1546 | 01FE26BEC042|01fe26bec042@kletech.ac.in|
+5 | Amulya | 1568 | 01FE26BEC081|01fe26bec081@kletech.ac.in|
 
 
 
